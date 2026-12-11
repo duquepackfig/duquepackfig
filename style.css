@@ -72,3 +72,20 @@
     @media(min-width:521px) and (max-width:760px){
       .secondary-grid .product-card:last-child{grid-column:1 / -1;width:calc((100% - 14px)/2);justify-self:center}
     }
+
+/* A galeria fica fora da área de conteúdo e já ocupa a largura da página. */
+.gallery-wrap {
+  margin-inline: 0;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .hero h1 {
+    font-size: clamp(32px, 12vw, 64px);
+  }
+}

@@ -1,0 +1,38 @@
+.access-recovery {
+  padding-block: 0 72px;
+}
+
+.recovery-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: clamp(18px, 4vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.recovery-panel h2 {
+  margin: 0 0 7px;
+  font-size: clamp(21px, 4vw, 30px);
+}
+
+.recovery-panel p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.recovery-panel .buy-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.recovery-panel .buy-button:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
