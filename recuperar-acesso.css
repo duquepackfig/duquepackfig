@@ -1,38 +1,13 @@
-.access-recovery {
-  padding-block: 0 72px;
-}
-
-.recovery-panel {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 20px;
-  padding: clamp(18px, 4vw, 30px);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--panel);
-}
-
-.recovery-panel h2 {
-  margin: 0 0 7px;
-  font-size: clamp(21px, 4vw, 30px);
-}
-
-.recovery-panel p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.55;
-}
-
-.recovery-panel .buy-button {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-}
-
-.recovery-panel .buy-button:focus-visible {
-  outline: 2px solid var(--red);
-  outline-offset: 2px;
-}
+/* Estilos restritos à seção de recuperação; preserva o layout original. */
+.access-recovery{padding-top:24px;padding-bottom:80px}
+.access-recovery .recovery-panel{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;padding:30px;border:1px solid #756740;border-radius:18px;background:linear-gradient(130deg,#22362a,#101b15)}
+.access-recovery h2{font-size:30px;letter-spacing:-.045em;line-height:1.15;margin:12px 0 16px;color:#e1c789}
+.access-recovery p{color:#bec8bc;font-size:14px;line-height:1.7;margin:0}
+.access-recovery .recovery-actions{display:flex;align-items:flex-start;flex-direction:column;gap:16px}
+.access-recovery .recovery-link{display:inline-flex;align-items:center;gap:15px;background:#d0b579;color:#18221b;padding:14px 20px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:800}
+.access-recovery .recovery-link:hover{background:#e4ce9a}
+.access-recovery .recovery-support{color:#d9c797;font-size:13px;text-underline-offset:4px;line-height:1.5}
+.access-recovery .recovery-note{max-width:350px;font-size:12px;color:#aebbae}
+.access-recovery a:focus-visible{outline:2px solid #d8be7d;outline-offset:5px}
+@media(max-width:760px){.access-recovery .recovery-panel{grid-template-columns:1fr;gap:24px;padding:24px}.access-recovery h2{font-size:27px}.access-recovery{padding-bottom:60px}}
+@media(max-width:520px){.access-recovery .recovery-link{width:100%;justify-content:center}}
